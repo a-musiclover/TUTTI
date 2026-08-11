@@ -1,0 +1,9 @@
+# Core runtime dependencies for TUTTI
+
+numpy>=1.26
+torch>=2.2
+transformers>=4.40
+tqdm>=4.66
+Unidecode>=1.4
+pyMV2H>=1.1
+abctoolkit

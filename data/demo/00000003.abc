@@ -1,0 +1,40 @@
+X:1
+%%score 1 { 2 | 3 }
+L:1/8
+M:6/8
+K:F
+V:1 treble nm="Violin"
+%%MIDI program 41
+V:2 treble nm="Harpsichord"
+%%MIDI program 7
+V:3 bass
+%%MIDI program 7
+V:1
+ d>ef e>ge | f3 g3 | a>gf e>fd | ^c3 A3 | f>ed c>dB | A>GF c3- | c>de f>ga | g>fe f3- | f>ga g3- | 
+ g>ab a>gf | e>fd c>d=B | c6 || c>dc c>dc | f3 e3- | e>fe g>fe | f3 d3 | g>ag b>ag | ^c2 A d>ef | 
+ e>fd d>e^c | d3- d>c=B | ^g3- g>a=b | c'3- c'>=ba | =b>a^g a3- | a>=b^g a3- | a>ef d3- | 
+ d>e^c d3- | d>ef e>fd | a3 A3 | f6- | f>ed c>d=B | A>GF c3- | c>BA d3- | d>cB e3- | e>d^c f3- | 
+ f>ga b>ge | ^c>de A>=Bc | d6- | d>e^f g3- | g>af e3 | d6- || d6 |] 
+V:2
+ d/A/d/e/f/d/ e/A/e/f/g/e/ | f/d/f/g/a/f/ g/d/g/a/b/g/ | a/f/g/a/b/a/ g/f/e/d/^c/d/ | 
+ ^c/=B/A/B/c/d/ e/d/c/B/A/G/ | F/E/F/G/A/=B/ c/d/c/_B/A/G/ | A/F/G/A/B/=B/ c/d/c/_B/A/G/ | 
+ A/G/F/G/A/B/ c/d/e/f/g/a/ | g/f/e/d/c/B/ A/c/d/e/f/g/ | f/g/f/e/d/c/ B/c/B/A/G/F/ | 
+ E/D/E/F/G/E/ F/G/A/=B/c/d/ | e/f/g/f/e/d/ e/d/c/d/c/=B/ | c/e/g/e/c/e/ c3 || 
+ c/G/c/d/e/f/ e/c/e/f/g/e/ | f/c/f/g/a/f/ g/f/e/d/c/B/ | A/=B/^c/d/e/f/ g/b/a/g/f/e/ | 
+ f/g/a/g/f/e/ d/e/f/e/d/c/ | B/G/B/d/g/a/ b/a/g/f/e/d/ | ^c/d/e/d/c/=B/ A/c/d/e/f/d/ | 
+ e/A/=B/^c/d/e/ f/e/d/c/B/A/ | d/A/=B/^c/d/e/ f/g/f/e/f/d/ | =b/a/^g/^f/e/d/ c/B/c/d/e/d/ | 
+ c/=B/c/d/e/c/ d/c/d/e/f/d/ | =B/c/d/e/f/d/ c/A/B/c/d/c/ | =B/c/d/c/d/B/ c/B/A/B/c/d/ | 
+ ^c/A/=B/c/d/e/ f/g/a/f/e/d/ | e/f/g/f/e/d/ f/g/a/g/f/e/ | d/e/d/c/B/A/ G/A/B/A/G/F/ | 
+ E/D/E/F/G/A/ G/F/E/F/G/E/ | F/D/F/A/d/f/ a/g/f/e/d/c/ | =B/c/B/A/G/F/ E/G/c/G/E/G/ | 
+ A/F/A/c/f/a/ g/f/e/d/c/B/ | A/G/F/G/A/F/ D/^F/G/A/B/c/ | B/A/G/A/B/G/ E/^G/A/=B/c/d/ | 
+ ^c/=B/A/B/A/G/ F/A/B/c/d/e/ | f/g/f/e/d/c/ B/d/g/d/B/G/ | E/A/^c/A/E/D/ ^C/E/A/E/C/E/ | 
+ D/^F/A/d/A/F/ D/F/A/d/A/F/ | D/G/B/G/D/B,/ D/G/B/G/D/B,/ | z/ ^C/E/G/E/C/ z/ C/E/A/E/C/ | 
+ z/ d/c/B/A/G/ ^F/G/F/E/D/C/ || [D^FA]6 |] 
+V:3
+ D,2 D ^C2 A, | D2 D, E,2 E | F,2 F G,2 G | A,2 =B, ^C2 A, | D,2 D E2 E, | F,2 G, A,>B,C | 
+ F,2 G, A,2 F, | C2 C, F,>G,A, | D,3- D,>E,F, | E,2 C, F,>E,D, | C,2 F, G,2 G,, | C,>E,G, C3 || 
+ C,2 C B,2 B,, | A,,2 A, G,2 G,, | A,,2 A, =B,2 ^C | D2 D, D>EF | G,2 F, E,2 G, | A,2 G, F,>E,D, | 
+ G,>A,B, A,2 A,, | D,>F,A, D3- | D>FE E2 ^G, | A,2 G, ^F,2 D, | ^G,2 E, F,>E,D, | E,2 E,, A,,>C,E, | 
+ A,3- A,>B,A, | G,>F,E, D,2 C, | B,,6 | A,,6 | D,>DC =B,2 A, | G,2 G,, C,2 E, | F,2 F,, E,2 C, | 
+ F,3- F,>G,A, | G,3- G,>A,B, | A,3- A,>=B,^C | D2 D, G,3- | G,>A,B, A,>G,A, | D,2 E, ^F,2 D, | 
+ G,2 A, B,2 G, | A,2 G, A,2 A,, | D,6- || D,6 |] 

@@ -1,0 +1,51 @@
+X:1
+%%score [ 1 | 2 | 3 | 4 ]
+L:1/8
+Q:1/4=116
+M:3/4
+K:Bb
+V:1 treble nm="Violin"
+%%MIDI program 41
+V:2 treble nm="Violin"
+%%MIDI program 41
+V:3 alto nm="Viola"
+%%MIDI program 42
+V:4 bass nm="Violoncello"
+%%MIDI program 43
+V:1
+ !f! (f2 d2) .B2 | F4 .D2 | .C2 (CDEF) | (E4 D2) | .C2 .C2 .C2 | .C2 (ABcA) | (B4 d2) | c2 z2 z2 || 
+ !p! (f4 g2) | (f4 e2) | (e2 d2) .c2 | c4 B2 | (B2 A2) .A2 | (A2 e2) .d2 | (c2 B2) .A2 | B2 z2 z2 || 
+ !p! (d2 B2) .d2 | .f2 .d2 .b2 | .g2 .e2 .c'2 | (b2 a2) z2 | !f! (f'2 e'2) .d'2 | .c'2 .b2 .a2 | 
+ (ag) .f2 .=e2 | f2 z2 z2 || !p! (c'2 a2) .c'2 | (b4 a2) | (c2 e2) .d2 | (c2 A2) .B2 | 
+ !f! (c2 d2) .=e2 | .f2 .g2 .a2 | (b2 g2) .c'2 | f2 z2 z2 | !p! (B2 A2) .B2 | (c2 d2) .e2 | 
+ (d2 c2) .B2 | f4 z2 | !f! (f2 d2) .B2 | F4 .D2 | .C2 (CDEF) | (E4 D2) | (C2 E2) .A,2 | B,2 z2 z2 || 
+ [K:Db]!p! f6 | f6 | (f2 g2) .f2 | (f2 e2) z2 | (a2 g2) .f2 | (f2 e2) .d2 | .c2 .B2 .=A2 | 
+ B2 z2 z2 || !f! B6 | b6 | B6 | b4 .a2 | (a2 g2) .f2 | (f2 e2) .d2 | (dc) .B2 .=A2 | B2 z2 z2 || 
+V:2
+ !f! [DB]4 z2 | (D4 B,2) | .A,2 (A,B,CD) | (C4 B,2) | .A,2 .A,2 .A,2 | .A,2 (CDEC) | (D2 F2 B2) | 
+ A2 z2 z2 || !p! (c4 d2) | (c4 B2) | A4 .G2 | G6 | (G2 F2) .F2 | F4 .F2 | (G2 F2) .E2 | D2 z2 z2 || 
+ !p! (D2 F2) .F2 | .B2 .F2 .d2 | .B2 .G2 .e2 | (d2 c2) z2 | !f! (d2 c2) .B2 | .e2 .d2 .c2 | 
+ (cB) .A2 .G2 | A2 z2 z2 || !p! (a2 f2) .a2 | (g4 f2) | (A2 c2) .B2 | (A2 E2) .D2 | 
+ !f! (C2 D2) .=E2 | .F2 .G2 .A2 | (B2 G2) .c2 | F2 z2 z2 | !p! (D2 E2) .D2 | (E2 F2) .G2 | 
+ (F2 E2) .D2 | C4 z2 | !f! [DB]4 z2 | (D4 B,2) | .A,2 (A,B,CD) | (C4 B,2) | C4 .E2 | D2 z2 z2 || 
+ [K:Db]!p! (d2 c2 B2) | (=A2 B2 c2) | d6 | (d2 c2) z2 | (d2 e2) .d2 | (d2 c2) .B2 | .G2 .F2 .E2 | 
+ D2 z2 z2 || !f! (F2 G2) .A2 | (B2 A2) .G2 | (F2 G2) .A2 | B4 .f2 | (f2 e2) .d2 | (d2 c2) .B2 | 
+ (G2 F2) .F2 | F2 z2 z2 || 
+V:3
+ !f! B,4 z2 | B,6 | .F,2 .F,2 .F,2 | B,6 | .F,2 .F,2 .F,2 | F,6 | (B,2 D2 B,2) | F2 z2 z2 || 
+ !p! (A4 =B2) | (A4 G2) | ^F4 .E2 | (E4 D2) | (C4 D2) | (E2 A,2) .B,2 | (E2 D2) .C2 | B,2 z2 z2 || 
+ !p! B,2 z2 z2 | B,2 z2 z2 | B,2 z2 z2 | F2 z2 z2 | !f! F2 z2 z2 | F2 z2 z2 | (B,2 C2) .C2 | 
+ F2 C2 F,2 || z6 | !p! (c2 =E2) .F2 | z6 | (F4 B,2) | !f! (C2 D2) .=E2 | .F2 .G2 .A2 | (B2 G2) .c2 | 
+ F2 z2 z2 | !p! B,6 | B,6 | B,6 | (A,2 G,2 F,2) | !f! B,4 z2 | B,6 | .F,2 .F,2 .F,2 | B,6 | 
+ G,4 .F,2 | F,2 z2 z2 || [K:Db]!p! (B2 A2 G2) | (F2 =G2 =A2) | B6 | A4 z2 | A6 | A4 .F2 | 
+ .E2 .D2 .C2 | B,2 z2 z2 || !f! (=D2 E2) .F2 | (G2 F2) .E2 | (=D2 E2) .F2 | G4 .=D2 | (E4 FG) | 
+ A4 .F2 | (E2 D2) .C2 | D2 z2 z2 || 
+V:4
+ !f! B,,4 z2 | B,,6 | .F,2 .F,2 .F,2 | B,,6 | .F,2 .F,2 .F,2 | F,6 | (B,,2 D,2 B,,2) | F,2 z2 z2 || 
+ z6 | z6 | z6 | z6 | !p! (F,2 E,2) .D,2 | (C,2 A,,2) .B,,2 | (E,2 F,2) .F,,2 | B,,2 z2 z2 || 
+ !p! B,,2 z2 z2 | B,,2 z2 z2 | B,,2 z2 z2 | F,2 z2 z2 | !f! F,2 z2 z2 | F,2 z2 z2 | 
+ (B,,2 C,2) .C,2 | F,2 C,2 F,,2 || z6 | !p! (C2 =E,2) .F,2 | z6 | (F,4 B,,2) | !f! (C,2 D,2) .=E,2 | 
+ .F,2 .G,2 .A,2 | (B,2 G,2) .C2 | F,2 z2 z2 | !p! B,,6 | B,,6 | B,,6 | (A,,2 G,,2 F,,2) | 
+ !f! B,,4 z2 | B,,6 | .F,2 .F,2 .F,2 | B,,6 | E,4 .F,2 | B,,2 z2 z2 || [K:Db] z6 | z6 | z6 | 
+ z2!p! (A,2 G,2) | (F,2 C,2) .D,2 | (A,,2 =A,,2) .B,,2 | .E,2 .F,2 .F,,2 | B,,2 z2 z2 || !f! B,,6 | 
+ B,6 | B,,6 | B,4 .=D,2 | (E,4 F,G,) | A,4 .B,2 | (E,2 F,2) .F,,2 | B,,2 z2 z2 || 

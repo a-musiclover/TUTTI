@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+
+# Data & Models 
+scripts/
+!scripts/extract_spectrogram.py
+data_upload/
+!data/demo/
+!data/demo/**
+checkpoints/
+*.pth
+*.ckpt
+outputs/
+output
+data/demo/

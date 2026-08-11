@@ -1,0 +1,81 @@
+X:1
+%%score { ( 1 2 6 ) | ( 3 4 5 ) }
+L:1/8
+M:4/4
+K:Bb
+V:1 treble nm="Harpsichord"
+%%MIDI program 7
+V:2 treble
+%%MIDI program 7
+V:6 treble
+%%MIDI program 7
+V:3 bass
+%%MIDI program 7
+V:4 bass
+%%MIDI program 7
+V:5 bass
+%%MIDI program 7
+V:1
+ z/ B/A/G/ | F/E/D/C/ B,B- B/A/G/F/ E/D/C/B,/ | G2- G/G/A/B/ A2- A/A/B/c/ | 
+ d2- d/d/=e/f/ g/f/e/d/ c2- | c/c/d/=e/ f2- f/f/e/d/ c2- | c/c/d/c/ B2- B/B/c/B/ A2- | 
+ A/A/B/A/ G2- G/F/G/F/ E2- | E/C/D/=E/ F/G/A/B/ c/d/e/f/ B2- | B/d/c/B/ A/G/F/=E/ F2 z/ B/A/G/ | 
+ F/E/D/C/ B,B- B/A/G/F/ E/D/C/B,/ | G2- G/G/A/B/ A2- A/A/B/c/ | d2- d/d/=e/f/ g/f/e/d/ c2- | 
+ c/c/d/=e/ f2- f/f/e/d/ c2- | c/c/d/c/ B2- B/B/c/B/ A2- | A/A/B/A/ G2- G/F/G/F/ E2- | 
+ E/C/D/=E/ F/G/A/B/ c/d/e/f/ B2- | B/d/c/B/ A/G/F/=E/ F2 z/ A/B/c/ | z f3- fe/d/ e2- | 
+ e/d/c/=B/ c/e/_a/c/ B/=A/G/^F/ G/A/_B/c/ | d2- d/G/c- c/e/d/c/ B2- | B/A/G/A/ ^F>G G/d/B/G/ _A2- | 
+ _A/A/G/F/ E2- E/E/D/C/ D2- | D/D/E/F/ G/F/G/A/ B/F/B/c/ d2- | d/c/d/e/ f2- f/B/c/d/ e/d/c/B/ | 
+ c2- c/e/d/c/ B2- B2- | B2 z/ c/B/A/ B2 z2 | z f3- fe/d/ e2- | 
+ e/d/c/=B/ c/e/_a/c/ B/=A/G/^F/ G/A/_B/c/ | d2- d/G/c- c/e/d/c/ B2- | B/A/G/A/ ^F>G G/d/B/G/ _A2- | 
+ _A/A/G/F/ E2- E/E/D/C/ D2- | D/D/E/F/ G/F/G/A/ B/F/B/c/ d2- | d/c/d/e/ f2- f/B/c/d/ e/d/c/B/ | 
+ c2- c/e/d/c/ B2- B2- | B2 z/ c/B/A/ B2 z/ B/c/d/ | z/ gf/- f/ed/- d/d/c/B/ AB | 
+ c/A/F- F/G/A/B/ c2- c/c/d/e/ | f2- f/B/c/d/ e/d/c/B/ z e- | e/d/c/B/- B/B/A B2 z2 |] 
+V:2
+ x2 | x8 | F/F/E/D/ E2- E/E/F/G/ F2- | F/F/G/A/ B4- B/B/A/G/ | A2- A/A/B/A/ G2- G/B/A/G/ | 
+ F2- F/A/G/F/ =E2- E/G/F/E/ | D2- D/F/=E/D/ C2- C/D/C/B,/ |  A,2 z2 z2 z/ A/G/F/ | 
+ =E2 z2 z/ B,/A,/G,/ F,2 | x8 | F/F/E/D/ E2- E/E/F/G/ F2- | F/F/G/A/ B4- B/B/A/G/ | 
+ A2- A/A/B/A/ G2- G/B/A/G/ | F2- F/A/G/F/ =E2- E/G/F/E/ | D2- D/F/=E/D/ C2- C/D/C/B,/ | 
+  A,2 z2 z2 z/ A/G/F/ | =E2 z2 z/ B,/A,/G,/ F,2 | z/ c3/2- c2 z/ G3/2- G2- | G2 z2 z4 | 
+ z/ c/B/A/ G>^F G2- G/G/F/=E/ | ^F G2 F z2 z/ E/=F/D/ | =B,2 z/ C/_A,/G,/ A,2- A,/A,/G,/F,/ | 
+ G,2 z E D2 z/ c/B/A/ | G2 z/ A/B/c/ F2 z2 | z/ B/A/G/ A2 z/ _A/G/F/ E/A/G/F/ | 
+ E/D/C/B,/ A,2 z/ E/D/C/ B,/ D/=E/^F/ | z/ c3/2- c2 z/ G3/2- G2- | G2 z2 z4 | 
+ z/ c/B/A/ G>^F G2- G/G/=F/=E/ | ^F G2 F z2 z/ E/=F/D/ | =B,2 z/ C/_A,/G,/ A,2- A,/A,/G,/F,/ | 
+ G,2 z E D2 z/ c/B/A/ | G2 z/ A/B/c/ F2 z2 | z/ B/A/G/ A2 z/ _A/G/F/ E/A/G/F/ | 
+ E/D/C/B,/ A,2 z/ E/D/C/ B,2 | z c BA G2- G/F=E/ | F/ z/ z z2 z/ B/A/G/ A2 | z/ e/d/c/ B2- B2 A2 | 
+ B z C>E- E/E/D/C/ D2 |] 
+V:3
+ z2 | z2 z D C2 z F,- | F,/B,,/E,/F,/ G,2- G,/C,/D,/=E,/ F,2- | F,/F,/G,/A,/ B,2- B,/G,/A,/B,/ C2- | 
+ C2 z F,- F,/F,/=E,/D,/ E,/C,/F,- | F,/E,/D,/C,/ D,/B,,/E,- E,/D,/C,/B,,/ C,/A,,/D,- | 
+ D,/C,/B,,/A,,/ B,,/G,,/C,/B,,/- B,,/B,,/A,,/G,,/ A,,2- | A,,/A,,/=B,,/^C,/ D,2 z/ D,/=E,/F,/ G,2- | 
+ G,/=E,/F,/G,/ A,/B,/C/B,/ A,2 z2 | z2 z D C2 z F,- | F,/B,,/E,/F,/ G,2- G,/C,/D,/=E,/ F,2- | 
+ F,/F,/G,/A,/ B,2- B,/G,/A,/B,/ C2- | C2 z F,- F,/F,/=E,/D,/ E,/C,/F,- | 
+ F,/E,/D,/C,/ D,/B,,/E,- E,/D,/C,/B,,/ C,/A,,/D,- | 
+ D,/C,/B,,/A,,/ B,,/G,,/C,/B,,/- B,,/B,,/A,,/G,,/ A,,2- | A,,/A,,/=B,,/^C,/ D,2 z/ D,/=E,/F,/ G,2- | 
+ G,/=E,/F,/G,/ A,/B,/C/B,/ A,2 z2 | z z/ G/ F2- FE/D/ C2- | CG,- G,F,- F,D, G,2- | 
+ G,^F, G,A, B,C D^C/D/ | A,B, A,2 G,2 z2 | z4 F,4- | 
+ F,/=B,,/C,/D,/ E,/D,/E,/F,/ G,F,- F,/F,/G,/A,/ | B,2 z2 z/ F,/G,/A,/ B,2- | 
+ B,/G,/A,/B,/ CF- F/B,/C/D/ E2- | E2 z/ G,/F,/E,/ F,2 z2 | z z/ G/ F2- FE/D/ C2- | 
+ CG,- G,F,- F,D, G,2- | G,^F, G,A, B,C D^C/D/ | A,B, A,2 G,2 z2 | z4 F,4- | 
+ F,/=B,,/C,/D,/ E,/D,/E,/F,/ G,F,- F,/F,/G,/A,/ | B,2 z2 z/ F,/G,/A,/ B,2- | 
+ B,/G,/A,/B,/ CF- F/B,/C/D/ E2- | E2 z/ G,/F,/E,/ F,2 z2 | z E F2 B,C- CB, | 
+ A,2 B,2- B,/G,/A,/B,/ C2- | C/F,/G,/A,/ B,2 z/ B,/C/D/ E/G/F/E/ | D/C/D/E/ FF,- F,4 |] 
+V:4
+ x2 | z B,,D,B,, z F, B,2- | B,/ z/ z z C, F,,2 z D, | B,,2 z G, C,2 z =E, | 
+ F,/F,,/G,,/A,,/ B,,/C,/D,/B,,/ C,4 | D,4 C,4 | B,,4 =E,,2 z/ F,,/G,,/E,,/ | 
+ F,,2 z/ D,,/=E,,/F,,/ G,,2 z/ G,,/A,,/B,,/ | C,4 F,4 | z B,,D,B,, z F, B,2- | 
+ B,/ z/ z z C, F,,2 z D, | B,,2 z G, C,2 z =E, | F,/F,,/G,,/A,,/ B,,/C,/D,/B,,/ C,4 | D,4 C,4 | 
+ B,,4 =E,,2 z/ F,,/G,,/E,,/ | F,,2 z/ D,,/=E,,/F,,/ G,,2 z/ G,,/A,,/B,,/ | C,4 F,4 | 
+ z2 z/ E/D/C/ =B,2 z/ G,/E,/C,/ | _A,,4 G,,3 =A,, | B,,2 E,2 D,4- | D,4 z/ E,/D,/C,/ =B,,2- | 
+ =B,,/G,,/A,,/B,,/ C,2- C,/B,,/C,/A,,/ B,,2 | C,4 B,,>C, D,2 | 
+ z/ C,/D,/E,/ F,/G,/A,/F,/ B,A, z/ G,/F,/E,/ | F,4 G,2- G,/G,/A,/B,/ | C,2 z F,, B,,2 z2 | 
+ z2 z/ E/D/C/ =B,2 z/ G,/E,/C,/ | _A,,4 G,,3 =A,, | B,,2 E,2 D,4- | D,4 z/ E,/D,/C,/ =B,,2- | 
+ =B,,/G,,/A,,/B,,/ C,2- C,/B,,/C,/A,,/ B,,2 | C,4 B,,>C, D,2 | 
+ z/ C,/D,/E,/ F,/G,/A,/F,/ B,A, z/ G,/F,/E,/ | F,4 G,2- G,/G,/A,/B,/ | C,2 z F,, B,,2 z2 | 
+ E,2 D,2 E,2 F,G, | F,>E, D,B,, E,2 z C, | D,2 z G, E,2 F,2 | B,E, F,2 B,,4 |] 
+V:5
+ x2 | z4 D,4 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | z4 D,4 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | 
+ x8 | x8 | x8 | x8 | x8 | x8 | x8 | z4 B,,2 z2 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | 
+ z4 B,,2 z2 | x8 | x8 | x8 | x8 |] 
+V:6
+ x2 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | 
+ A>A D2 z E- E2- | E2 z2 z4 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | A>A D2 z E- E2- | E2 z2 z4 | x8 | 
+ x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 | x8 |] 

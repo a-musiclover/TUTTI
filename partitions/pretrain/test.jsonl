@@ -1,0 +1,6 @@
+{"spectrogram": "data/demo/00000000.npy", "output": "data/demo/00000000.abc"}
+{"spectrogram": "data/demo/00000002.npy", "output": "data/demo/00000002.abc"}
+{"spectrogram": "data/demo/00000003.npy", "output": "data/demo/00000003.abc"}
+{"spectrogram": "data/demo/00000004.npy", "output": "data/demo/00000004.abc"}
+{"spectrogram": "data/demo/00000005.npy", "output": "data/demo/00000005.abc"}
+

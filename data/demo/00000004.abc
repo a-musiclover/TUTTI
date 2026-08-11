@@ -1,0 +1,29 @@
+X:1
+%%score { 1 | ( 2 3 ) }
+L:1/8
+Q:1/4=114
+M:3/4
+K:G
+V:1 treble nm="Piano"
+%%MIDI program 1
+V:2 bass
+%%MIDI program 1
+V:3 bass
+%%MIDI program 1
+V:1
+ !p! z6 | z2 z3/2!p! B,/ E>F | G2 E>F G>A | B2 B>A G>F | E2 G2 F>E | B,2 z2 z2 | 
+ !<(! E2 F>G A>B!<)! | !>(! c2 B2!>)! z2 | A>G F>G F>E | B4 z2 | !pp! B2 c>B A>G | F2 G2 z2 | 
+ B2 c>B A>G | F2 E2 z2 | z2 [GBe]2 [EGB]2 | z2 [GBe]2 [EGB]2 | !f! [EG^Ae]2 z2 z2 | 
+ !p! (G2 F>G A>B | c>B F2) ([^DG]2 | E2) z2 z2 | !pp! (!arpeggio![GBeg]2 [Ff]>[Gg] [Aa]>[Bb] | 
+ [cc']>[Bb] [ee']2) z2 | [Q:1/4=92]!pp! [E,G,B,E]6- | [E,G,B,E]6 |] 
+V:2
+ E,,2 [B,,E,G,]2 [B,,E,G,]2 | E,,2 [B,,E,G,]2 [B,,E,G,]2 | E,,2 [B,,E,G,]2 [B,,E,G,]2 | 
+ ^D,,2 [B,,F,A,]2 [B,,F,A,]2 | C,,2 [C,E,G,]2 [C,E,G,]2 | G,,,2 [B,,E,G,]2 [B,,E,G,]2 | 
+ A,,,2 [A,,C,F,]2 [A,,C,F,]2 | G,,,2 [G,,B,,E,]2 [G,,B,,E,]2 | F,,,2 [F,,^A,,E,]2 [F,,A,,E,]2 | 
+ B,,,2 [B,,^D,]2 [B,,D,]2 |  z2 [B,^DA]2 [B,DA]2 | z2 [B,EG]2 [B,EG]2 | z2 [B,^DA]2 [B,DA]2 | 
+ z2 [EG]2 z2 |  [E,,E,]2 [G,,G,]2 [E,,E,]2 | [D,,D,]2 [^C,,^C,]2 [=C,,=C,]2 | [C,E,G,^A,]2 z2 z2 | 
+  ([B,-E]6 | [B,^D]2) z2 ([B,,A,]2 | !ped! [E,G,]2) E,,2 z2 | 
+ !ped! z2!ped-up! ([B,,E,G,]2 [B,,E,G,]2 | [B,,E,G,]2) z2 z2 | [E,,,E,,]6- | [E,,,E,,]6 |] 
+V:3
+ x6 | x6 | x6 | x6 | x6 | x6 | x6 | x6 | x6 | x6 |  x6 | x6 | x6 | x6 |  x6 | x6 | x6 |  x6 | 
+ x4 x2 | x6 | E,,6 | E,,2 x4 | x6 | x6 |] 
