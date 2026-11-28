@@ -9,7 +9,7 @@ __pycache__/
 env/
 
 # Data & Models 
-scripts/
+scripts/*
 !scripts/extract_spectrogram.py
 data_upload/
 !data/demo/
